@@ -31,9 +31,9 @@ springdoc:
     operationsSorter: method
 
 jwt:
-  secret: YmFzZTY0LWVuY29kZWQtc2VjcmV0LWtleS1zaG9wZmxvdy10ZXN0LW11c3QtYmUtYXRfbGVhc3QtMjU2LWJpdHM=
-  expiration: 86400000 
-  refreshExpiration: 604800000
+  secret: ${JWT_SECRET}  # base64-encoded, at least 256 bits — see .env.example
+  expiration: ${JWT_EXPIRATION:86400000}
+  refreshExpiration: ${JWT_REFRESH_EXPIRATION:604800000}
 
 stripe:
   api:
